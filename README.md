@@ -1,53 +1,49 @@
-# 🎮 Tic-Tac-Toe (x86 Assembly)
+# Tic-Tac-Toe in Assembly
 
-This project is a classic **Tic-Tac-Toe** game implemented using **x86 Assembly Language**. It runs in a terminal interface and is designed to help explore the low-level workings of game logic and I/O at the hardware-near level.
+A two-player Tic-Tac-Toe game written in 8086 Assembly. It runs in the terminal through DOSBox.
 
-## 📌 Features
+![Start screen](1.png)
 
-- 🧠 Two-player turn-based gameplay
-- 🕹️ CLI interface for move selection
-- 🏆 Win and draw condition detection
-- 📦 Compact and optimized code structure
-- 💻 Written in pure Assembly (MASM/TASM compatible)
+## Features
 
-## 🛠 Technology Stack
+- Two players take turns, with X going first
+- Numbered board: enter a cell number to place your mark
+- Win and draw detection
+- Rules screen at the start
 
-- **Language**: x86 Assembly
-- **Assembler**: MASM / TASM / NASM (depending on setup)
-- **Environment**: DOSBox (recommended) or any compatible x86 emulator
+## How to play
 
-## 🚀 How to Run
+1. Player 1 is **X** and Player 2 is **O**.
+2. On your turn, type the number of an empty cell.
+3. The first player with three marks in a row, column or diagonal wins.
+
+## Run it
+
+You need [DOSBox](https://www.dosbox.com/) and TASM (Turbo Assembler).
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/jawadurrehrman48/Tic-Tac-Toe-.git
-   cd Tic-Tac-Toe-
-2. Open mycode.asm in your assembler environment:
-3. Assemble and link the code:
-   ```bash
+   git clone https://github.com/jawadurrehman48/Tic-Tac-Toe-.git
+   ```
+2. Copy `mycode.asm` into the folder that contains `TASM.EXE` and `TLINK.EXE`, and mount that folder in DOSBox.
+3. Assemble, link and run:
+   ```
    tasm mycode.asm
    tlink mycode.obj
-4. Run the executable using:
-   ```bash
    mycode.exe
-.
+   ```
 
-## 📸 Screenshots
+## Screenshots
 
-### 🧩 Game Preview
-![Game Start](1.png)
+**Game rules**
 
-### 🎮 Gameplay in Action
-![Gameplay](3.png)
+![Game rules](2.png)
 
-### 🏁 Win Condition
-![Win Screen](2.png)
+**Winning the game**
 
+![Player 1 wins](3.png)
 
+## Authors
 
-
-   
-
-
- 
-
+- Romina Nadeem
+- [Jawad Ur Rehman](https://github.com/jawadurrehman48)
